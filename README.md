@@ -24,6 +24,7 @@
 | # | 标题 | 领域 |
 |---|------|------|
 | 01 | [GitHub 被低估的 10 类功能](./notes/github-power-features.md) | 工具 / 个人 IP |
+| 02 | [互联网"薅羊毛"赛道全景](./notes/side-income-tracks.md) | 副业 / 赚钱 |
 
 ### til/ — Today I Learned
 每天学到的小知识点。一条几行，不追求完整。
